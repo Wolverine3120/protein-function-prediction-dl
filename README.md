@@ -1,4 +1,4 @@
-#Protein Function Prediction Using Deep Learning
+## **Protein Function Prediction Using Deep Learning**
 
 This project explores the application of deep learning methods for protein function prediction from amino acid sequences. The objective is to classify proteins according to their biological functions and Gene Ontology (GO) annotations using sequence-based machine learning approaches.
 
